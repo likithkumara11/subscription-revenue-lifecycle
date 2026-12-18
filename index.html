@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Subscription Revenue Lifecycle · Quote to Cash to Close</title>
+<meta name="claude:search" content="An interactive finance simulator for an enterprise software company, covering quote to cash to close. Step through months to see SSP revenue allocation, revenue plans, billing, AR aging, journal entries, deferred revenue rollforward, ARR and RPO. Styled like an ERP screen with a left step menu and tables. Also known as a revenue recognition or ASC 606 demo.">
+<meta name="description" content="End-to-end subscription finance simulator: quote, contract, ASC 606 allocation, revenue plans, billing, cash, general ledger, contract changes, month-end close and multi-book, modeled on NetSuite Advanced Revenue Management.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Demo Company <span>Subscription Revenue Lab</span></div>
+  <div class="asof">
+    <label for="asof-select">Accounting period</label>
+    <button class="btn small" data-action="prev-period" aria-label="Previous period">&lsaquo;</button>
+    <select id="asof-select" data-action="set-period"></select>
+    <button class="btn small" data-action="next-period" aria-label="Next period">&rsaquo;</button>
+  </div>
+</header>
+<div class="layout">
+  <nav class="sidenav" id="sidenav" aria-label="Steps"></nav>
+  <main class="page" id="page"></main>
+</div>
+<script src="js/data.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
